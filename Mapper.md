@@ -1,1 +1,4 @@
-Mapping logic
+Mapping Logic
+		MapTargetHasChanged
+		MapTargetIsRequired
+		MapTargetValueIsValid
