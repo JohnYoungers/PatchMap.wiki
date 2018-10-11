@@ -1,10 +1,10 @@
 **PatchMap Library**
 * Maps
-  * FieldMap
-  * CompoundMap
-* Mapper
-* PatchOperations
+  * [FieldMap](https://github.com/jayoungers/PatchMap/wiki/Field-Map)
+  * [CompoundMap](https://github.com/jayoungers/PatchMap/wiki/Compound-Map)
+* [Mapper](https://github.com/jayoungers/PatchMap/wiki/Mapper)
+* [PatchOperations](https://github.com/jayoungers/PatchMap/wiki/Patch-Operations)
 
 **Examples**
-* ASP.Net (Framework 4.7) + EF6
-* ASP.Net Core + EFCore
+* ASP.Net (4.7)/EF6
+* ASP.Net Core (2.1)/EFCore
