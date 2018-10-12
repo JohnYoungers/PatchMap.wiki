@@ -39,6 +39,27 @@ For example, let's add a new `Url` property to our `Blog` object:
 ![fieldmap_required_enabled](https://user-images.githubusercontent.com/6578515/46871783-e78a0b00-cdf7-11e8-9295-3932f2710fd5.gif)
 
 Here we're saying the field is required during any update (entity is not new), but it's only enabled for newer blogs (id greater than 100).
+
+***
+
+Generally, an Entity's child entities should be handled with their own Mapper; however, for simple collections (such as strings), it may make sense to handle those at the parent Entity level.  You can handle these collections in one of two ways (or both):
+
+```C#
+mapper.AddMap(vm => vm.Tags).HasPostMap(PostMapTagsCollection);
+mapper.AddMap(vm => vm.Tags).IsCollectionItem().HasPostMap(PostMapIndividualTag);
+```
+
+Where the first map deals with the entire collection, which would map to a `JsonPatch` such as:
+```json
+[{ "operation": "replace", "path": "Tags", "value": ["A", "B", "C"]}]
+```
+
+And the second map handles individual updates, such as:
+```json
+[{ "operation": "remove", "path": "Tags/A"}]
+```
+
+How you choose to handle collections in your API is entirely up to your particular use case.
 ***
 
 The last setting of a `FieldMap` is the `Label`.  The label does not impact mapping in any way, but is intended to help with validation messages.
