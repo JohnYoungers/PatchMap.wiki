@@ -5,7 +5,7 @@ The [ASP.Net (4.7) EF6](https://github.com/jayoungers/PatchMap/tree/master/Examp
 * `EF6AspNetWebApi.Data` - Entity Classes
 * `EF6AspNetWebApi` - Business Logic
    * `Application` - Used to initialize the SQL Context and Serilog logging for the front end applications (i.e. the REST API, the test apps, etc).
-   * `BaseCommand` - Filtering and helper functions intended for us in your commands.
+   * `BaseCommand` - Filtering and helper functions intended for use in your commands.
       * `EnsureExists` - If the passed in argument is null, this will throw an `ItemNotFoundException`.  This is an easy way to short-circuit your business logic for situations that should not occur (i.e. a consumer is using the wrong ids).  The REST API is wired up to respond with 404 anytime this exception is thrown. 
       * `FilterToList` & `FilterToFirstOrDefault` - simple querying helpers that include LinqKit's `AsExpandable()` to ensure your maps are handled correctly by EF6.
    * `BasePatchCommand` - an extension of `BaseCommand` that sets up a `PatchMap.Mapper` for a given type.  **This also contains the EF6 specific mapper hooks.**
