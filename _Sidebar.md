@@ -6,5 +6,5 @@
 * [PatchOperations](https://github.com/jayoungers/PatchMap/wiki/Patch-Operations)
 
 **Examples**
-* ASP.Net (4.7)/EF6
-* ASP.Net Core (2.1)/EFCore
+* [ASP.Net (4.7)/EF6](https://github.com/jayoungers/PatchMap/wiki/ASP.Net-(4.7)-EF6)
+* [ASP.Net Core (2.1)/EFCore](https://github.com/jayoungers/PatchMap/wiki/ASP.Net-Core-(2.1)-EFCore)
