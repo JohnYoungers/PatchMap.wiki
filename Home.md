@@ -27,3 +27,9 @@ public class BlogsController : BaseController
     }
 }
 ```
+
+The library consists of three parts:
+
+1. A method to convert [HTTP Patch messages](https://github.com/jayoungers/PatchMap/wiki/PATCH-HTTP-Messages) into a list of `PatchOperation`.
+1. A method to convert any `object` into a list of `PatchOperation`.
+1. A `Mapper`, which can take some sort of Entity and a list of `PatchOperation`, and given a set of defined [Maps](https://github.com/jayoungers/PatchMap/wiki/Field-Map), apply the `PatchOperation`s to the target Entity.
