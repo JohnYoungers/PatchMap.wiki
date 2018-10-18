@@ -1,3 +1,6 @@
+**Concepts**
+  * [PATCH HTTP Verb](https://github.com/jayoungers/PatchMap/wiki/PATCH-HTTP-Messages)
+
 **PatchMap Library**
 * Maps
   * [FieldMap](https://github.com/jayoungers/PatchMap/wiki/Field-Map)
