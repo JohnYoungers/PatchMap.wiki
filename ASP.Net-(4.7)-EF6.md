@@ -18,8 +18,8 @@ The [ASP.Net (4.7) EF6](https://github.com/jayoungers/PatchMap/tree/master/Examp
    * `Filters\ItemNotFoundExceptionFilterAttribute` - return `404` anytime this exception is thrown.
    * `Filters\JsonPatchParseExceptionFilterAttribute` - return `400` anytime a consumer/developer passes in an invalid JSON patch.
    * `Filters\PatchCommandResultFilterAttribute` - respond with 201 or 200 for successful patches and 400 for those that resulted in validation results
-   * `Handlers\ODataResultHandler` - if this was an OData call and the consumer requested a `$count`, include that count as a result header
-   * `Handlers\VersionHandler` - On all API Responses will respond with the version of the project's assembly. This can be a useful key on the UI to determine if the user should refresh the application.
+   * `Handlers\ODataResultHandler` - if this was an OData call and the consumer requested a `$count`, include that count as a response header
+   * `Handlers\VersionHandler` - For all API Responses we will respond with the version of the project's assembly. This can be a useful key on the UI to determine if the user should refresh the application.
    * `Swashbuckle/*` - Filters to ensure our API shows up correctly in the swagger documentation
 * `EF6AspNetWebApi.Web.Tests` - REST Web API Tests
-   * All controller methods should be tested here: the website must be running in order for them to work.  You'll want to verify the methods are working, the query string parameters are working, and likely access control as well
+   * All controller methods should be tested here: the website must be running in order for them to work.  You'll want to verify the methods are working, the query string parameters are working, and likely authentication/authorization as well
